@@ -1,0 +1,2088 @@
+{
+  "status": 200,
+  "path": "/api/v3/onchain/pools/megafilter?networks=solana&pool_created_hour_min=48&pool_created_hour_max=72&sort=pool_created_at_desc&page=5",
+  "data": {
+    "data": [
+      {
+        "id": "solana_9bRBxqFgWjMSWixVD3aQ9XFmpBwDMhdYYCsCnk8VgXuP",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.0000001391960889",
+          "base_token_price_native_currency": "0.000000000601883468088278",
+          "quote_token_price_usd": "60.0940805624",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.0000000006018834681",
+          "quote_token_price_base_token": "1661451182.86141",
+          "address": "9bRBxqFgWjMSWixVD3aQ9XFmpBwDMhdYYCsCnk8VgXuP",
+          "name": "Dog Think / SOL",
+          "pool_created_at": "2026-12-08T08:58:49Z",
+          "fdv_usd": "278.3259071051",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "0.0"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_6LGt4SVimsuwKihcoCTNA1yWxsD9uGieijdWGrfdpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_2vgcS4nnhkVEUsZbaHdYXY6BEWHZ1qsUwQKajkAtzxup",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000178779245",
+          "base_token_price_native_currency": "0.0000000297999148555454",
+          "quote_token_price_usd": "59.9932066549",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002979991486",
+          "quote_token_price_base_token": "33557142.8592157",
+          "address": "2vgcS4nnhkVEUsZbaHdYXY6BEWHZ1qsUwQKajkAtzxup",
+          "name": "Crunch / SOL",
+          "pool_created_at": "2026-12-08T08:58:47Z",
+          "fdv_usd": "1787.79245",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "1468.3048"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_5Qnki3yVfbFqBYHU5rfPHLsAQbkRnkgG36iBRXudpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_Gxq1VLYC49W2avEXycySmXmzfP73TjdWBhwULQzwM6GW",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.0000006885471351",
+          "base_token_price_native_currency": "0.0000000114793407760675",
+          "quote_token_price_usd": "59.981417798",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000001147934078",
+          "quote_token_price_base_token": "87113016.2879067",
+          "address": "Gxq1VLYC49W2avEXycySmXmzfP73TjdWBhwULQzwM6GW",
+          "name": "WEIRDCAT / SOL",
+          "pool_created_at": "2026-12-08T08:58:44Z",
+          "fdv_usd": "1377.0942702",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "561.9298"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_DRnpVXyuLxUHRPKEkQjTANeq6BELDwpUdjMdaN95pump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_BLLgv77Z8WhLyngEb6qBDCRquCp8VPQHY3RUisyLrZua",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000001675672096",
+          "base_token_price_native_currency": "0.0000000279784761659247",
+          "quote_token_price_usd": "59.8914710712",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002797847617",
+          "quote_token_price_base_token": "35741760.7045344",
+          "address": "BLLgv77Z8WhLyngEb6qBDCRquCp8VPQHY3RUisyLrZua",
+          "name": "$SNAIL / SOL",
+          "pool_created_at": "2026-12-08T08:58:39Z",
+          "fdv_usd": "1675.672096",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "1378.5576"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_GkJMgYubRuYBKNeqytu8QPz8XrTTqiqQxzvxWdN4pump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_4PJ7MTVej2Jz2jpzEQHRFsdmnynmufS7vhZ4VH1Hzsyy",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000003443188494",
+          "base_token_price_native_currency": "0.000000000573068626097006",
+          "quote_token_price_usd": "60.0833536773",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.0000000005730686261",
+          "quote_token_price_base_token": "1744991706.85838",
+          "address": "4PJ7MTVej2Jz2jpzEQHRFsdmnynmufS7vhZ4VH1Hzsyy",
+          "name": "HALH / SOL",
+          "pool_created_at": "2026-12-08T08:58:37Z",
+          "fdv_usd": "68.86376988",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "27.9194"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_9dHBjKKtkU6ksrrHUpkuqRVsWZmrbtrESAekhcyhpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_2J4cSBLkqfR5mMg1yhCyRnXcg45zirgsQxiAu8craBER",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000192276327",
+          "base_token_price_native_currency": "0.00000000320554784579583",
+          "quote_token_price_usd": "59.9823606474",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000003205547846",
+          "quote_token_price_base_token": "311959155.846489",
+          "address": "2J4cSBLkqfR5mMg1yhCyRnXcg45zirgsQxiAu8craBER",
+          "name": "Alt Coin / SOL",
+          "pool_created_at": "2026-12-08T08:58:36Z",
+          "fdv_usd": "384.552654",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "180.3518"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_7t8Zjk584URRthK5hXpKYQ69c6PXL1A39DCneak2pump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_Gm1DSmCvwxizQk49Af8hcJ6KD6J35aJu7XKTgEtCVdZt",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000009963451147",
+          "base_token_price_native_currency": "0.000000000156111808964953",
+          "quote_token_price_usd": "60.4569595623",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000000156111809",
+          "quote_token_price_base_token": "6405665315.32858",
+          "address": "Gm1DSmCvwxizQk49Af8hcJ6KD6J35aJu7XKTgEtCVdZt",
+          "name": "USELESS / SOL",
+          "pool_created_at": "2026-12-08T08:58:33Z",
+          "fdv_usd": "9.963451147",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "14.7201"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_CfdgXha2mXAyxZ1sbhNey5RFVznZLYsiz2Qk1RvsbJzF",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "raydium",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_CPvmcoKPQHTKjRoTNPxUQ3veTWdZN3xRyoKx9X8RaBgq",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000002725017042",
+          "base_token_price_native_currency": "0.0000000453698068389311",
+          "quote_token_price_usd": "60.0623461176",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000004536980684",
+          "quote_token_price_base_token": "22041090.0921429",
+          "address": "CPvmcoKPQHTKjRoTNPxUQ3veTWdZN3xRyoKx9X8RaBgq",
+          "name": "Avinnaarjuk / SOL",
+          "pool_created_at": "2026-12-08T08:58:33Z",
+          "fdv_usd": "2725.0129790615",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "0.000000419498031752294"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_Ga6CA3WVXWtCPBTVoNcjb1P6pYEb61mtbE9r7sijpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "meteora-damm-v2",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_4mCreP1bZPus93oJH2QztDe2izAhqavRSn2Z5jjr7iCi",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000003297630346",
+          "base_token_price_native_currency": "0.0000000526928018060899",
+          "quote_token_price_usd": "50634.3261178358",
+          "quote_token_price_native_currency": "809.085382647265",
+          "base_token_price_quote_token": "0.00000000006512637966",
+          "quote_token_price_base_token": "15354761085.2941",
+          "address": "4mCreP1bZPus93oJH2QztDe2izAhqavRSn2Z5jjr7iCi",
+          "name": "BUDDY / WBTC",
+          "pool_created_at": "2026-12-08T08:58:31Z",
+          "fdv_usd": "3297.6303459957",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "6.24"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 5,
+              "buyers": 0,
+              "sellers": 5,
+              "unique_traders": 5
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "1.7069687208"
+          },
+          "reserve_in_usd": "2596.5754"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_51w7A6cXAXBCViFxrA4W2W2h2LhcWkUYunbkp2UAmEAG",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_DdHc9dc3vxrnZvqpd1Wnh8SZDWGWZJSuPvFTP1NUdqBb",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000001886119431",
+          "base_token_price_native_currency": "0.0000000314341719664288",
+          "quote_token_price_usd": "60.0021986686",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000003143417197",
+          "quote_token_price_base_token": "31812512.8623711",
+          "address": "DdHc9dc3vxrnZvqpd1Wnh8SZDWGWZJSuPvFTP1NUdqBb",
+          "name": "WEIRDCAT / SOL",
+          "pool_created_at": "2026-12-08T08:58:22Z",
+          "fdv_usd": "3772.238862",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "1545.6082"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_GJ9HdVubJ4B9SricQxrCanMztyB4uFHr5Er3sjjepump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_5oj1LZdqjfEQ1sZ69E4PKFLmdBpWcgq13Koamocywsz3",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000002613594265",
+          "base_token_price_native_currency": "0.0000000435011676495376",
+          "quote_token_price_usd": "60.0810140482",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000004350116765",
+          "quote_token_price_base_token": "22987888.6943079",
+          "address": "5oj1LZdqjfEQ1sZ69E4PKFLmdBpWcgq13Koamocywsz3",
+          "name": "HALH / SOL",
+          "pool_created_at": "2026-12-08T08:58:18Z",
+          "fdv_usd": "5227.1885226324",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "2114.3222"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_GoSnzSM3kxzKRxWSywyAuJfHe5zrW6SzVU1e2B3Apump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_4coK6FfecXgS1f7rfmimv57MbWFpBTx1pkREmSJYgVU4",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000002595352211",
+          "base_token_price_native_currency": "0.0000000000431980908406198",
+          "quote_token_price_usd": "60.0802526413",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000000004319809084",
+          "quote_token_price_base_token": "23149171191.1417",
+          "address": "4coK6FfecXgS1f7rfmimv57MbWFpBTx1pkREmSJYgVU4",
+          "name": "BUDDY / SOL",
+          "pool_created_at": "2026-12-08T08:58:15Z",
+          "fdv_usd": "5.190704422",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "4.8148"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_7HX6VGBmqSaosk2MDTGedAwKqYZZwcoHvjzvjyjm6Ghv",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_6uY4Hx4GS57xocbioiYWSgQ9D1zMCeUuu4Vbnxggypgy",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000001687246438",
+          "base_token_price_native_currency": "0.0000000280817769834895",
+          "quote_token_price_usd": "60.0833216232",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002808177698",
+          "quote_token_price_base_token": "35610282.0910494",
+          "address": "6uY4Hx4GS57xocbioiYWSgQ9D1zMCeUuu4Vbnxggypgy",
+          "name": "EQUALITY / SOL",
+          "pool_created_at": "2026-12-08T08:58:13Z",
+          "fdv_usd": "1687.246438",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "1383.6519"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_BjWu6dDYxft9DvcNM8sBaLjcoEMyYshjNcaNd11Tpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_HDXCXeNBCDW3HDPJNt7VgV5fJU8dUDo7aiEMUk58JQfi",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00005347026605",
+          "base_token_price_native_currency": "0.000000926592056959467",
+          "quote_token_price_usd": "62.9800615961",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000926592057",
+          "quote_token_price_base_token": "1079223.58333333",
+          "address": "HDXCXeNBCDW3HDPJNt7VgV5fJU8dUDo7aiEMUk58JQfi",
+          "name": "LIANG / SOL",
+          "pool_created_at": "2026-12-08T08:58:07Z",
+          "fdv_usd": "42818.9395773898",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "23682.28"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 2,
+              "sells": 2,
+              "buyers": 2,
+              "sellers": 2,
+              "unique_traders": 4
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.01813656608"
+          },
+          "reserve_in_usd": "0.0124"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_ETvr5Fm9gMAfdWw5HUA2TrvCrJpF32ZfHcicuDzwb4n1",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "meteora-damm-v2",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_D5EBuSvsfWP1cFMj3UMvkPvh6fHXYohwWNa6JRMhvnnH",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00009827447064",
+          "base_token_price_native_currency": "0.00000163808296718434",
+          "quote_token_price_usd": "59.9937550698",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000001638082967",
+          "quote_token_price_base_token": "610469.689284954",
+          "address": "D5EBuSvsfWP1cFMj3UMvkPvh6fHXYohwWNa6JRMhvnnH",
+          "name": "LIANG / SOL",
+          "pool_created_at": "2026-12-08T08:58:07Z",
+          "fdv_usd": "78698.1051562232",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "0.0062"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_ETvr5Fm9gMAfdWw5HUA2TrvCrJpF32ZfHcicuDzwb4n1",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pumpswap",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_7rVfUfCFyDWA3CJxwm7SU4Ce3XvHaR72PvFTrWSKCAv7",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.0000000001497101705",
+          "base_token_price_native_currency": "0.00000000000249501247506252",
+          "quote_token_price_usd": "60.00377632",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000000002495012475",
+          "quote_token_price_base_token": "400799599198.374",
+          "address": "7rVfUfCFyDWA3CJxwm7SU4Ce3XvHaR72PvFTrWSKCAv7",
+          "name": "LIANG / SOL",
+          "pool_created_at": "2026-12-08T08:58:07Z",
+          "fdv_usd": "0.119887766",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "0.1243"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_ETvr5Fm9gMAfdWw5HUA2TrvCrJpF32ZfHcicuDzwb4n1",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "meteora-dbc",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_28xVugkSwjFBmK1LC4iN5NMhBgkjncXqpdVuJQw93GJK",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000001737779404",
+          "base_token_price_native_currency": "0.0000000292378983375868",
+          "quote_token_price_usd": "59.4358522",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002923789834",
+          "quote_token_price_base_token": "34202184.7279785",
+          "address": "28xVugkSwjFBmK1LC4iN5NMhBgkjncXqpdVuJQw93GJK",
+          "name": "SAPOCAT / SOL",
+          "pool_created_at": "2026-12-08T08:58:02Z",
+          "fdv_usd": "1737.779404",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "1392.7242"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_D5iTk8M3GExX7Ww47i3zwPmen7zf9SFv5oxEbXzBpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_GxyXJp9uqxWB2hJzky4KYUcbDSFvj2CmoZWZSh35tWAz",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000003138767327",
+          "base_token_price_native_currency": "0.0000000523093548840898",
+          "quote_token_price_usd": "47955.8732999874",
+          "quote_token_price_native_currency": "798.378338465846",
+          "base_token_price_quote_token": "0.00000000006551950668",
+          "quote_token_price_base_token": "15262630178.3866",
+          "address": "GxyXJp9uqxWB2hJzky4KYUcbDSFvj2CmoZWZSh35tWAz",
+          "name": "BUDDY / WBTC",
+          "pool_created_at": "2026-12-08T08:58:01Z",
+          "fdv_usd": "3138.767327",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "2577.3971"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_AZh5HwBiudWZzeiUZCrzqsyLYc95nwMme7u8quKervtL",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_2ftrPVPn9cPko2PCiSYNPcY7Jc3x62gwK9Uqr45JBpiu",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000003126263344",
+          "base_token_price_native_currency": "0.0000000516958699988425",
+          "quote_token_price_usd": "48180.8459521187",
+          "quote_token_price_native_currency": "796.718150242395",
+          "base_token_price_quote_token": "0.00000000006488602021",
+          "quote_token_price_base_token": "15411640238.5768",
+          "address": "2ftrPVPn9cPko2PCiSYNPcY7Jc3x62gwK9Uqr45JBpiu",
+          "name": "BUDDY / WBTC",
+          "pool_created_at": "2026-12-08T08:57:58Z",
+          "fdv_usd": "3126.263344",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "2547.3156"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_wY1Qyacqt3hYN7C2KUh97P6Cgidi41A8r7TdddJcNdH",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_5TTJY1NY6JZeFcWUfWhPgLL7zm8TKXYnRCPwKggFfHMD",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.0000001632012311",
+          "base_token_price_native_currency": "0.00000000262400218773103",
+          "quote_token_price_usd": "59.9948245076",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000002624002188",
+          "quote_token_price_base_token": "381097243.239991",
+          "address": "5TTJY1NY6JZeFcWUfWhPgLL7zm8TKXYnRCPwKggFfHMD",
+          "name": "Aetheris / SOL",
+          "pool_created_at": "2026-12-08T08:57:56Z",
+          "fdv_usd": "326.4024621389",
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h6": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h24": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "0.0",
+            "h6": "0.0",
+            "h24": "0.0"
+          },
+          "reserve_in_usd": "89.4677"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_7HjqAnGhosGFpuBTN9mXuwJhoqM8CawMKbLGBmPJpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
