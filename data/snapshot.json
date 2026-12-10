@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-10T09:01:49.097155Z",
+  "alive_threshold_usd": 10000,
+  "pages_per_window": 10,
+  "sort": "pool_created_at_desc",
+  "networks": [
+    "solana"
+  ],
+  "total_calls": 80,
+  "total_pools_sampled": 1600,
+  "methodology": "Birth-cohort survival sample from CoinGecko Pro Onchain megafilter (GET). Each window is a 24h birth cohort (age N days = pools created (N-1)*24 to N*24 hours ago, via pool_created_hour_min/max), first 10 pages (20 pools/page, up to 200 pools) sorted pool_created_at_desc (newest-first within the window \u2014 NOT a random sample; see METHODOLOGY.md sort-bias note). Alive = current reserve_in_usd >= $10,000 (numeric fields arrive as strings, parsed with float-or-0; null counts as not alive). Launchpad = dex id from the pool's dex relationship; unlisted dexes grouped as 'others'. No total cohort count is returned by megafilter, so only sampled pools are reported.",
+  "windows": [
+    {
+      "age_days": 1,
+      "hour_min": 0,
+      "hour_max": 24,
+      "sample_size": 200,
+      "alive_count": 20,
+      "alive_pct": 10.0
+    },
+    {
+      "age_days": 2,
+      "hour_min": 24,
+      "hour_max": 48,
+      "sample_size": 200,
+      "alive_count": 2,
+      "alive_pct": 1.0
+    },
+    {
+      "age_days": 3,
+      "hour_min": 48,
+      "hour_max": 72,
+      "sample_size": 200,
+      "alive_count": 4,
+      "alive_pct": 2.0
+    },
+    {
+      "age_days": 5,
+      "hour_min": 96,
+      "hour_max": 120,
+      "sample_size": 200,
+      "alive_count": 9,
+      "alive_pct": 4.5
+    },
+    {
+      "age_days": 7,
+      "hour_min": 144,
+      "hour_max": 168,
+      "sample_size": 200,
+      "alive_count": 7,
+      "alive_pct": 3.5
+    },
+    {
+      "age_days": 14,
+      "hour_min": 312,
+      "hour_max": 336,
+      "sample_size": 200,
+      "alive_count": 7,
+      "alive_pct": 3.5
+    },
+    {
+      "age_days": 21,
+      "hour_min": 480,
+      "hour_max": 504,
+      "sample_size": 200,
+      "alive_count": 11,
+      "alive_pct": 5.5
+    },
+    {
+      "age_days": 30,
+      "hour_min": 696,
+      "hour_max": 720,
+      "sample_size": 200,
+      "alive_count": 5,
+      "alive_pct": 2.5
+    }
+  ],
+  "launchpads": [
+    {
+      "dex": "raydium-launchlab",
+      "pools": 9,
+      "alive": 3,
+      "alive_pct": 33.33
+    },
+    {
+      "dex": "others",
+      "pools": 453,
+      "alive": 56,
+      "alive_pct": 12.36
+    },
+    {
+      "dex": "meteora-dbc",
+      "pools": 42,
+      "alive": 2,
+      "alive_pct": 4.76
+    },
+    {
+      "dex": "pump-fun",
+      "pools": 1095,
+      "alive": 4,
+      "alive_pct": 0.37
+    },
+    {
+      "dex": "moonshot",
+      "pools": 1,
+      "alive": 0,
+      "alive_pct": 0.0
+    }
+  ],
+  "per_window_launchpads": {
+    "1": {
+      "meteora-dbc": {
+        "pools": 8,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "others": {
+        "pools": 41,
+        "alive": 19,
+        "alive_pct": 46.34
+      },
+      "pump-fun": {
+        "pools": 150,
+        "alive": 1,
+        "alive_pct": 0.67
+      },
+      "raydium-launchlab": {
+        "pools": 1,
+        "alive": 0,
+        "alive_pct": 0.0
+      }
+    },
+    "2": {
+      "meteora-dbc": {
+        "pools": 10,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "others": {
+        "pools": 30,
+        "alive": 1,
+        "alive_pct": 3.33
+      },
+      "pump-fun": {
+        "pools": 160,
+        "alive": 1,
+        "alive_pct": 0.62
+      }
+    },
+    "3": {
+      "meteora-dbc": {
+        "pools": 6,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "others": {
+        "pools": 29,
+        "alive": 4,
+        "alive_pct": 13.79
+      },
+      "pump-fun": {
+        "pools": 164,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "raydium-launchlab": {
+        "pools": 1,
+        "alive": 0,
+        "alive_pct": 0.0
+      }
+    },
+    "5": {
+      "meteora-dbc": {
+        "pools": 5,
+        "alive": 2,
+        "alive_pct": 40.0
+      },
+      "others": {
+        "pools": 32,
+        "alive": 7,
+        "alive_pct": 21.88
+      },
+      "pump-fun": {
+        "pools": 162,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "raydium-launchlab": {
+        "pools": 1,
+        "alive": 0,
+        "alive_pct": 0.0
+      }
+    },
+    "7": {
+      "meteora-dbc": {
+        "pools": 13,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "others": {
+        "pools": 46,
+        "alive": 7,
+        "alive_pct": 15.22
+      },
+      "pump-fun": {
+        "pools": 141,
+        "alive": 0,
+        "alive_pct": 0.0
+      }
+    },
+    "14": {
+      "moonshot": {
+        "pools": 1,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "others": {
+        "pools": 61,
+        "alive": 7,
+        "alive_pct": 11.48
+      },
+      "pump-fun": {
+        "pools": 136,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "raydium-launchlab": {
+        "pools": 2,
+        "alive": 0,
+        "alive_pct": 0.0
+      }
+    },
+    "21": {
+      "others": {
+        "pools": 84,
+        "alive": 9,
+        "alive_pct": 10.71
+      },
+      "pump-fun": {
+        "pools": 113,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "raydium-launchlab": {
+        "pools": 3,
+        "alive": 2,
+        "alive_pct": 66.67
+      }
+    },
+    "30": {
+      "others": {
+        "pools": 130,
+        "alive": 2,
+        "alive_pct": 1.54
+      },
+      "pump-fun": {
+        "pools": 69,
+        "alive": 2,
+        "alive_pct": 2.9
+      },
+      "raydium-launchlab": {
+        "pools": 1,
+        "alive": 1,
+        "alive_pct": 100.0
+      }
+    }
+  },
+  "failures": []
+}

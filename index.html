@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rug Radar — Solana New-Pool Risk Feed</title>
+<meta name="description" content="Live feed of newly created Solana pools with a transparent, data-driven risk score. Data by CoinGecko API. Not financial advice.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🛡️</span>
+    <div>
+      <h1>Rug Radar</h1>
+      <p class="tagline">New Solana pools, scored before you ape. Data by CoinGecko API.</p>
+    </div>
+  </div>
+  <div class="controls">
+    <label class="refresh-label">
+      Auto-refresh
+      <select id="refreshRate">
+        <option value="60" selected>60s</option>
+        <option value="120">120s</option>
+        <option value="0">Off</option>
+      </select>
+    </label>
+    <button id="refreshBtn" class="btn">↻ Refresh now</button>
+    <button id="settingsBtn" class="btn btn-ghost">API key</button>
+  </div>
+</header>
+
+<section class="notice">
+  <strong>⚠️ Not financial advice.</strong>
+  Risk scores are a transparent heuristic computed from public onchain data
+  (liquidity, pool age, trader concentration, sell pressure, holder data when
+  available). A “Low” score does <em>not</em> mean a token is safe — new pools
+  can rug in minutes. Always verify the token yourself before trading.
+  <a href="METHODOLOGY.md">How the score works →</a>
+</section>
+
+<section id="settings" class="settings hidden">
+  <h2>API key (optional)</h2>
+  <p>
+    The feed works <strong>without any key</strong> (CoinGecko demo + GeckoTerminal
+    free APIs). If you hold a CoinGecko <strong>Analyst</strong> key (e.g. from the
+    Long Tail hackathon), paste it here to unlock the Pro endpoints
+    (megafilter, token info, trades) directly from CoinGecko.
+    The key is stored <strong>only in your browser's localStorage</strong> and is
+    never sent anywhere except CoinGecko's API. It is never committed to the repo.
+  </p>
+  <div class="settings-row">
+    <input id="apiKeyInput" type="password" placeholder="x-cg-pro-api-key (optional)" autocomplete="off">
+    <button id="saveKeyBtn" class="btn">Save locally</button>
+    <button id="clearKeyBtn" class="btn btn-ghost">Clear</button>
+  </div>
+  <p id="keyStatus" class="muted"></p>
+</section>
+
+<main>
+  <section id="survival" class="survival" aria-label="Launchpad survival study">
+    <div class="survival-head">
+      <h2>How many new Solana pools survive?</h2>
+      <p class="muted">
+        Birth-cohort sample from the CoinGecko API (megafilter): pools born N days
+        ago, still holding <strong>$10k+ liquidity</strong> today.
+        <a href="METHODOLOGY.md">Methodology →</a>
+      </p>
+    </div>
+    <div id="survivalHeadline" class="survival-headline">
+      <p class="muted">Loading survival snapshot…</p>
+    </div>
+    <div class="survival-body">
+      <div class="survival-chart">
+        <h3>Survival curve — alive % by pool age</h3>
+        <div id="survivalChart"></div>
+      </div>
+      <div class="survival-table-wrap">
+        <h3>Survival by launchpad (all cohorts pooled)</h3>
+        <div id="survivalTable"></div>
+        <p class="muted small">Ranked by alive %. Small samples (n &lt; 20) are noisy — check the pool count before trusting a %.</p>
+      </div>
+    </div>
+    <p id="survivalMeta" class="muted small survival-meta"></p>
+  </section>
+
+  <div id="statusBar" class="statusbar">
+    <span id="statusText">Loading new pools…</span>
+    <span id="quotaText" class="muted"></span>
+  </div>
+  <div id="feed" class="feed"></div>
+  <p class="attribution">
+    Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a>
+    · Onchain data via GeckoTerminal (CoinGecko) ·
+    <a href="https://solscan.io" target="_blank" rel="noopener">Solscan</a> links per pool.
+    Built for the Long Tail hackathon (CoinGecko API × Superteam), Analytics track.
+  </p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
