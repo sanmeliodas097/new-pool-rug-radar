@@ -4,6 +4,8 @@
  *
  * Data sources (all keyless by default):
  *  - Feed:   CoinGecko demo API  https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools
+ *            (fallback: GeckoTerminal https://api.geckoterminal.com/api/v2/networks/solana/new_pools —
+ *             same pool shape, keyless — used when the demo endpoint 401s, as it does since Dec 2026)
  *  - Enrich: GeckoTerminal API   https://api.geckoterminal.com/api/v2/networks/solana/...
  * Optional: a CoinGecko Analyst (Pro) key, stored ONLY in localStorage,
  * switches enrichment to https://pro-api.coingecko.com/api/v3/onchain/...
@@ -26,6 +28,7 @@ const state = {
   timer: null,
   lastFetchAt: null,
   callsThisSession: 0,
+  feedVia: null, // "CoinGecko API" or "GeckoTerminal" (fallback)
 };
 
 const $ = (id) => document.getElementById(id);
@@ -183,7 +186,17 @@ async function loadFeed() {
     state.lastFetchAt = cached.at;
     return { fromCache: true };
   }
-  const json = await apiFetch(`${CG_DEMO}/networks/solana/new_pools?page=1`);
+  // CoinGecko demo new_pools started returning 401 without a key (Dec 2026);
+  // GeckoTerminal serves the same pool shape keyless — fall back to it so the
+  // feed keeps working with real live data. No numbers are invented either way.
+  let json;
+  try {
+    json = await apiFetch(`${CG_DEMO}/networks/solana/new_pools?page=1`);
+    state.feedVia = "CoinGecko API";
+  } catch (e) {
+    json = await apiFetch(`${GT_API}/networks/solana/new_pools?page=1`);
+    state.feedVia = "GeckoTerminal (CoinGecko demo feed now requires a key)";
+  }
   state.pools = (json.data || []).slice(0, FEED_SIZE);
   state.lastFetchAt = Date.now();
   localStorage.setItem(CACHE_KEY, JSON.stringify({ at: state.lastFetchAt, pools: state.pools }));
@@ -310,7 +323,7 @@ async function refresh() {
     render();
     const when = state.lastFetchAt ? new Date(state.lastFetchAt).toLocaleTimeString() : "—";
     setStatus(
-      `${state.pools.length} newest Solana pools · updated ${when}${fromCache ? " (cached)" : ""}`,
+      `${state.pools.length} newest Solana pools · updated ${when}${fromCache ? " (cached)" : ""} · feed via ${state.feedVia || "CoinGecko API"}`,
       `API calls this session: ${state.callsThisSession} · Feed refreshes 1 call/min · Deep-check 3 calls/pool (lazy, on click)`
     );
   } catch (e) {

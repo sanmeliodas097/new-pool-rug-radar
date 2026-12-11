@@ -13,7 +13,7 @@
 
 | Layer | Source | Key needed? |
 |---|---|---|
-| Feed (newest Solana pools) | CoinGecko demo API `GET /onchain/networks/solana/new_pools` | No |
+| Feed (newest Solana pools) | CoinGecko demo API `GET /onchain/networks/solana/new_pools` — fallback: GeckoTerminal `GET /networks/solana/new_pools` (same shape, keyless) when the demo endpoint 401s, as it does since Dec 2026 | No |
 | Survival snapshot (birth cohorts) | CoinGecko Pro API `GET /onchain/pools/megafilter` via `snapshot.py`, cached as `data/snapshot.json` | Yes — Analyst key, via the connector helper only (never in the repo) |
 | Deep-check: token info, pool detail, trades | GeckoTerminal free API `https://api.geckoterminal.com/api/v2/...` | No |
 | Deep-check (alternative path) | CoinGecko Pro API `https://pro-api.coingecko.com/api/v3/onchain/...` | Yes — Analyst key (optional, localStorage only) |

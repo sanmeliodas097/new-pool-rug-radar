@@ -16,7 +16,10 @@ Submit deadline: **15 Dec 2026, 23:59 UTC**.
   dashboard renders the headline stat, survival curve, and launchpad table
   from that file. See [METHODOLOGY.md](METHODOLOGY.md#survival-study).
 - **Feed:** the 20 newest Solana pools from the CoinGecko demo API
-  (`GET /onchain/networks/solana/new_pools`), refreshed every 60s.
+  (`GET /onchain/networks/solana/new_pools`), refreshed every 60s. If the
+  demo endpoint rejects keyless calls (401 since Dec 2026), the feed falls
+  back to the GeckoTerminal free API (`GET /networks/solana/new_pools`),
+  which returns the same pool shape — still live data, no key.
 - **Score v1 (no key needed):** liquidity thinness, pool age, trader
   concentration, sell pressure, price action — see [METHODOLOGY.md](METHODOLOGY.md).
 - **Deep-check (click any card):** holder distribution, dev holding,
